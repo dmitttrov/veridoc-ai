@@ -9,7 +9,7 @@ dependencies = [
     # Floor for CVE-2025-62727 and CVE-2026-48818 (DoS); requires starlette 1.x,
     # so FastAPI is bumped to a version that supports it.
     "starlette>=1.1.0,<2",
-    "uvicorn[standard]>=0.30,<0.55",
+    "uvicorn[standard]>=0.30,<0.57",
     "pydantic>=2.8,<3",
     "pydantic-settings>=2.4,<3",
     "python-multipart>=0.0.9,<0.1",
